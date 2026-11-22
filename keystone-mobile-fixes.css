@@ -57,3 +57,19 @@ input[type="tel"] {
     word-break: break-word;
   }
 }
+
+/* keystone-home-jurisdiction-cards */
+/* Ensure home jurisdiction cards never crop top flags/titles */
+.elementor-element-76d280b5,
+.elementor-element-5524803f,
+.elementor-element-26e4b458,
+.elementor-element-391281c5,
+.elementor-element-8fc91d7,
+.elementor-element-1936f27f {
+  background-position: center top !important;
+  background-size: cover !important;
+}
+
+.homepage-img-fit {
+  object-position: center top !important;
+}
