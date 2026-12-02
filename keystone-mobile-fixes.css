@@ -59,7 +59,7 @@ input[type="tel"] {
 }
 
 /* keystone-home-jurisdiction-cards */
-/* Cleanly frame home jurisdiction cards without cropping flags, titles, or banners */
+/* Cleanly frame and enlarge home jurisdiction cards without empty white gaps or cropping */
 .elementor-element-76d280b5,
 .elementor-element-5524803f,
 .elementor-element-2365cf0d,
@@ -71,8 +71,55 @@ input[type="tel"] {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  padding: 12px 8px !important;
+  align-self: center !important;
+  padding: 0 !important;
+  background-color: transparent !important;
   background-image: none !important;
+}
+
+@media (min-width: 768px) {
+  .elementor-element-4b5e3c,
+  .elementor-element-33ea1ba,
+  .elementor-element-42b95e59,
+  .elementor-element-653ea2cf,
+  .elementor-element-1e56cb96,
+  .elementor-element-7f029d56,
+  .elementor-element-770bbd6e,
+  .elementor-element-6748324e {
+    --width: 49% !important;
+    width: 49% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .elementor-element-76d280b5,
+  .elementor-element-5524803f,
+  .elementor-element-2365cf0d,
+  .elementor-element-26e4b458,
+  .elementor-element-391281c5,
+  .elementor-element-8fc91d7,
+  .elementor-element-211e41dd,
+  .elementor-element-1936f27f {
+    --width: 49% !important;
+    width: 49% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .elementor-element-76d280b5,
+  .elementor-element-5524803f,
+  .elementor-element-2365cf0d,
+  .elementor-element-26e4b458,
+  .elementor-element-391281c5,
+  .elementor-element-8fc91d7,
+  .elementor-element-211e41dd,
+  .elementor-element-1936f27f {
+    --width: 100% !important;
+    width: 100% !important;
+    margin: 0 0 12px 0 !important;
+  }
 }
 
 .homepage-img-fit {
@@ -82,7 +129,7 @@ input[type="tel"] {
   aspect-ratio: 3 / 2;
   object-fit: contain;
   object-position: center center;
-  border-radius: 14px;
+  border-radius: 16px;
   display: block;
   margin: 0 auto;
 }
